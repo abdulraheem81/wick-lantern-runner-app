@@ -1,0 +1,8 @@
+07c03fdf886cb4cd9391e6b4e7861ac8a89ff9bdd48cec3fb981857695b2822b  Wick-1.0.0-android-older-32bit.apk
+4055260a709578c99587ea82e7eb65b31af6fae41bb37a7be357667ce154e23e  Wick-1.0.0-android.apk
+3d4b2fb15cd16a73aec7608db486e4e4105a99ae35a9a6e1135625f1a01d06de  Wick-1.0.0-linux-amd64.deb
+a25e9228cad93af7605b1ceb1cd4e1aef5e35b1fbd453abd5fe5c8afb8a8a43b  Wick-1.0.0-linux-x86_64.AppImage
+c9eccc08cf854b28fbeee4dcbb8c66c2bb20e5c2f63dd93c4e8d5e0a14b081e6  Wick-1.0.0-linux-x86_64.tar.gz
+2568375f9a1b932e4b03cca147fedfbcb8d5223d1d68049ba211eaa8f2f74772  Wick-1.0.0-mac.dmg
+181f746a7781b81cfbbea0d4bbf54cd2a81aecac11d31ef83f816070ff9ec19a  Wick-1.0.0-windows-portable.zip
+f5daf81a64ea4672d3dc85d06c39528916b13a4e81a587fccc5f16110148b654  Wick-1.0.0-windows-setup.exe
