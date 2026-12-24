@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wick: Lantern Runner</title>
+<meta name="description" content="A free 3D speed platformer. Run downhill, light the lamps and stay ahead of the dark across 30 stages.">
+<meta property="og:title" content="Wick: Lantern Runner">
+<meta property="og:description" content="A free 3D speed platformer with 30 stages.">
+<meta property="og:image" content="https://abdulraheem81.github.io/wick-lantern-runner-app/img/meadow.jpg">
+<link rel="icon" href="icon.svg">
+<style>
+:root{--ink:#241536;--paper:#fff6e2;--flame:#ff8a2b;--brass:#f4b64a;--plum:#6a4bc0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.6 "Trebuchet MS","Avenir Next",Verdana,sans-serif}
+a{color:inherit}
+.hero{min-height:92vh;display:flex;align-items:flex-end;background:linear-gradient(to top,rgba(36,21,54,.9),rgba(36,21,54,.05) 62%),url(img/meadow.jpg) center/cover;color:#fff}
+.wrap{width:min(1080px,100% - 40px);margin:0 auto}
+.hero .wrap{padding:0 0 56px}
+h1{font-size:clamp(44px,8vw,92px);line-height:.98;margin:0 0 14px;letter-spacing:-.02em;max-width:9ch}
+.hero p{font-size:21px;max-width:34ch;margin:0 0 26px}
+.btn{display:inline-block;padding:14px 24px;border-radius:14px;font-weight:700;text-decoration:none;margin:0 10px 10px 0}
+.go{background:var(--flame);color:var(--ink)}
+.alt{background:rgba(255,255,255,.16);color:#fff}
+.btn:hover{filter:brightness(1.1)}
+:focus-visible{outline:3px solid var(--plum);outline-offset:3px}
+.hero :focus-visible{outline-color:#fff}
+section{padding:72px 0}
+h2{font-size:clamp(28px,4vw,42px);line-height:1.1;margin:0 0 24px}
+.dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:2px;background:var(--ink);border:2px solid var(--ink);border-radius:18px;overflow:hidden}
+.dl div{background:#fff;padding:24px}
+.dl h3{margin:0 0 4px;font-size:22px}
+.dl p{margin:0 0 14px;font-size:15px;opacity:.8}
+.dl a{font-weight:700;color:var(--plum)}
+.dl span{display:block;font-size:15px;margin-top:8px}
+.worlds{background:var(--ink);color:#fff}
+.strip{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+figure{margin:0;grid-column:span 2}
+figure:nth-child(-n+2){grid-column:span 3}
+figure img{width:100%;display:block;border-radius:12px}
+figcaption{font-size:16px;padding:8px 2px 0;color:#e9dcff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+table{border-collapse:collapse;width:100%}
+td{padding:9px 0;border-bottom:1px solid rgba(36,21,54,.18)}
+td:last-child{text-align:right;font-weight:700}
+footer{padding:28px 0 48px;font-size:15px;border-top:1px solid rgba(36,21,54,.18)}
+@media(max-width:760px){.two{grid-template-columns:1fr;gap:40px}figure,figure:nth-child(-n+2){grid-column:1/-1}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<h1>Wick: Lantern Runner</h1>
+<p>Run downhill, light the lamps, and stay ahead of the dark. A free 3D platformer with 30 stages.</p>
+<a class="btn go" href="play/">Play in your browser</a><a class="btn alt" href="#download">Download</a>
+</div></header>
+
+<main>
+<section id="download"><div class="wrap">
+<h2>Download version 1.0.0</h2>
+<div class="dl">
+<div><h3>Windows</h3><p>Windows 10 or newer, 64-bit</p><a href="https://github.com/abdulraheem81/wick-lantern-runner-app/releases/download/v1.0.0/Wick-1.0.0-windows-setup.exe">Installer</a><span><a href="https://github.com/abdulraheem81/wick-lantern-runner-app/releases/download/v1.0.0/Wick-1.0.0-windows-portable.exe">Portable .exe</a></span></div>
+<div><h3>Mac</h3><p>Apple Silicon and Intel</p><a href="https://github.com/abdulraheem81/wick-lantern-runner-app/releases/download/v1.0.0/Wick-1.0.0-mac.dmg">Disk image (.dmg)</a></div>
+<div><h3>Linux</h3><p>64-bit</p><a href="https://github.com/abdulraheem81/wick-lantern-runner-app/releases/download/v1.0.0/Wick-1.0.0-linux-x86_64.AppImage">AppImage</a><span><a href="https://github.com/abdulraheem81/wick-lantern-runner-app/releases/download/v1.0.0/Wick-1.0.0-linux-amd64.deb">.deb</a> &nbsp; <a href="https://github.com/abdulraheem81/wick-lantern-runner-app/releases/download/v1.0.0/Wick-1.0.0-linux-x86_64.tar.gz">.tar.gz</a></span></div>
+<div><h3>Android</h3><p>Android 7 or newer. Contains ads.</p><a href="https://github.com/abdulraheem81/wick-lantern-runner-app/releases/download/v1.0.0/Wick-1.0.0-android.apk">App (.apk)</a></div>
+</div>
+</div></section>
+
+<section class="worlds"><div class="wrap">
+<h2>Five worlds between you and dawn</h2>
+<div class="strip">
+<figure><img src="img/cliffs.jpg" alt="Wick jumping a misty gap in a green meadow" loading="lazy"><figcaption>Dusk Meadow</figcaption></figure>
+<figure><img src="img/canyon.jpg" alt="Wick floating on an updraft past two windmills" loading="lazy"><figcaption>Windmill Canyon</figcaption></figure>
+<figure><img src="img/frost.jpg" alt="Wick running toward a wall of ice among snowy pines" loading="lazy"><figcaption>Frostglass Peaks</figcaption></figure>
+<figure><img src="img/foundry.jpg" alt="Wick beside a fire geyser under orange trees" loading="lazy"><figcaption>Ember Foundry</figcaption></figure>
+<figure><img src="img/gloom.jpg" alt="Wick on a floating rock in a purple night forest" loading="lazy"><figcaption>The Gloom</figcaption></figure>
+</div>
+</div></section>
+
+<section><div class="wrap two">
+<div><h2>Controls</h2>
+<table>
+<tr><td>Move</td><td>Arrows or A / D</td></tr>
+<tr><td>Jump, hold to go higher</td><td>Space</td></tr>
+<tr><td>Dash through ice and enemies</td><td>X or Shift</td></tr>
+<tr><td>Blaze, when the heat bar is full</td><td>C</td></tr>
+<tr><td>Pause</td><td>Esc</td></tr>
+</table>
+<p>Gamepads work too. Phones and tablets get on-screen buttons.</p></div>
+<div><h2>If your device warns you</h2>
+<p><strong>Mac:</strong> open System Settings, then Privacy &amp; Security, and allow Wick.</p>
+<p><strong>Windows:</strong> choose More info, then Run anyway.</p>
+<p><strong>Android:</strong> allow your browser to install apps when asked.</p>
+<p>These appear because the game doesn't have a paid developer certificate. Running slowly? Set Graphics to light on the title screen.</p></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<p><strong>Privacy:</strong> Wick has no accounts, and your progress stays on your device. The Android version shows ads from Unity Ads, set to non-personalized. Unity handles ad data under <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">its own privacy policy</a>. The other versions have no ads.</p>
+<p><a href="https://github.com/abdulraheem81/wick-lantern-runner-app/issues">Report a problem</a> &nbsp; <a href="https://github.com/abdulraheem81/wick-lantern-runner-app/releases">All downloads</a></p>
+</div></footer>
+</body>
+</html>
