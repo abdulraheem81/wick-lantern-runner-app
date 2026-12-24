@@ -2,7 +2,7 @@
 
 A free 3D speed platformer. Run downhill, light the lamps, and stay ahead of the dark across 30 stages.
 
-![Wick running through a green meadow at dusk](docs/img/meadow.jpg)
+![Wick running through a green meadow at dusk](docs/img/cliffs.jpg)
 
 **[Play in your browser](https://abdulraheem81.github.io/wick-lantern-runner-app/play/)** or **[download the game](https://github.com/abdulraheem81/wick-lantern-runner-app/releases/latest)**
 

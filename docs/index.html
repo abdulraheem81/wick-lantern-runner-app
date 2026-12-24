@@ -7,14 +7,14 @@
 <meta name="description" content="A free 3D speed platformer. Run downhill, light the lamps and stay ahead of the dark across 30 stages.">
 <meta property="og:title" content="Wick: Lantern Runner">
 <meta property="og:description" content="A free 3D speed platformer with 30 stages.">
-<meta property="og:image" content="https://abdulraheem81.github.io/wick-lantern-runner-app/img/meadow.jpg">
+<meta property="og:image" content="https://abdulraheem81.github.io/wick-lantern-runner-app/img/hero.jpg">
 <link rel="icon" href="icon.svg">
 <style>
 :root{--ink:#241536;--paper:#fff6e2;--flame:#ff8a2b;--brass:#f4b64a;--plum:#6a4bc0}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.6 "Trebuchet MS","Avenir Next",Verdana,sans-serif}
 a{color:inherit}
-.hero{min-height:92vh;display:flex;align-items:flex-end;background:linear-gradient(to top,rgba(36,21,54,.9),rgba(36,21,54,.05) 62%),url(img/meadow.jpg) center/cover;color:#fff}
+.hero{min-height:92vh;display:flex;align-items:flex-end;background:linear-gradient(to right,rgba(36,21,54,.82),rgba(36,21,54,0) 60%),url(img/hero.jpg) 62% 50%/cover;color:#fff}
 .wrap{width:min(1080px,100% - 40px);margin:0 auto}
 .hero .wrap{padding:0 0 56px}
 h1{font-size:clamp(44px,8vw,92px);line-height:.98;margin:0 0 14px;letter-spacing:-.02em;max-width:9ch}
@@ -44,7 +44,7 @@ table{border-collapse:collapse;width:100%}
 td{padding:9px 0;border-bottom:1px solid rgba(36,21,54,.18)}
 td:last-child{text-align:right;font-weight:700}
 footer{padding:28px 0 48px;font-size:15px;border-top:1px solid rgba(36,21,54,.18)}
-@media(max-width:760px){.two{grid-template-columns:1fr;gap:40px}figure,figure:nth-child(-n+2){grid-column:1/-1}}
+@media(max-width:760px){.hero{background:linear-gradient(to top,rgba(36,21,54,.95) 30%,rgba(36,21,54,0) 75%),url(img/hero.jpg) 60% 0/auto 72% no-repeat,#241536}.two{grid-template-columns:1fr;gap:40px}figure,figure:nth-child(-n+2){grid-column:1/-1}}
 </style>
 </head>
 <body>
