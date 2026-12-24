@@ -4,14 +4,14 @@ A free 3D speed platformer. Run downhill, light the lamps, and stay ahead of the
 
 ![Wick running through a green meadow at dusk](docs/img/cliffs.jpg)
 
-**[Play in your browser](https://abdulraheem81.github.io/wick-lantern-runner-app/play/)** or **[download the game](https://github.com/abdulraheem81/wick-lantern-runner-app/releases/latest)**
+## Download version 1.0.0
 
-| System | File |
+| System | Download |
 |---|---|
-| Windows 10 or newer | `windows-setup.exe`, or `windows-portable.exe` with no install |
-| Mac, Apple Silicon and Intel | `mac.dmg` |
-| Linux, 64-bit | `linux-x86_64.AppImage`, `linux-amd64.deb` or `.tar.gz` |
-| Android 7 or newer | `android.apk` (contains ads) |
+| Windows 10 or newer | [Installer](https://github.com/abdulraheem81/wick-lantern-runner-app/raw/main/downloads/Wick-1.0.0-windows-setup.exe) or [portable .zip](https://github.com/abdulraheem81/wick-lantern-runner-app/raw/main/downloads/Wick-1.0.0-windows-portable.zip) |
+| Mac, Apple Silicon and Intel | [Disk image (.dmg)](https://github.com/abdulraheem81/wick-lantern-runner-app/raw/main/downloads/Wick-1.0.0-mac.dmg) |
+| Linux, 64-bit | [AppImage](https://github.com/abdulraheem81/wick-lantern-runner-app/raw/main/downloads/Wick-1.0.0-linux-x86_64.AppImage), [.deb](https://github.com/abdulraheem81/wick-lantern-runner-app/raw/main/downloads/Wick-1.0.0-linux-amd64.deb) or [.tar.gz](https://github.com/abdulraheem81/wick-lantern-runner-app/raw/main/downloads/Wick-1.0.0-linux-x86_64.tar.gz) |
+| Android 7 or newer (contains ads) | [App (.apk)](https://github.com/abdulraheem81/wick-lantern-runner-app/raw/main/downloads/Wick-1.0.0-android.apk) or [older 32-bit phones](https://github.com/abdulraheem81/wick-lantern-runner-app/raw/main/downloads/Wick-1.0.0-android-older-32bit.apk) |
 
 ## Controls
 | Action | Keys |
