@@ -4,14 +4,14 @@ A free 3D speed platformer. Run downhill, light the lamps, and stay ahead of the
 
 ![Wick running through a green meadow at dusk](docs/img/cliffs.jpg)
 
-## Download version 1.0.0
+## Download
 
 | System | Download |
 |---|---|
 | Windows 10 or newer | [Installer](https://github.com/abdulraheem81/wick-lantern-runner-app/raw/main/downloads/Wick-1.0.0-windows-setup.exe) or [portable .zip](https://github.com/abdulraheem81/wick-lantern-runner-app/raw/main/downloads/Wick-1.0.0-windows-portable.zip) |
 | Mac, Apple Silicon and Intel | [Disk image (.dmg)](https://github.com/abdulraheem81/wick-lantern-runner-app/raw/main/downloads/Wick-1.0.0-mac.dmg) |
 | Linux, 64-bit | [AppImage](https://github.com/abdulraheem81/wick-lantern-runner-app/raw/main/downloads/Wick-1.0.0-linux-x86_64.AppImage), [.deb](https://github.com/abdulraheem81/wick-lantern-runner-app/raw/main/downloads/Wick-1.0.0-linux-amd64.deb) or [.tar.gz](https://github.com/abdulraheem81/wick-lantern-runner-app/raw/main/downloads/Wick-1.0.0-linux-x86_64.tar.gz) |
-| Android 7 or newer (contains ads) | [App (.apk)](https://github.com/abdulraheem81/wick-lantern-runner-app/raw/main/downloads/Wick-1.0.0-android.apk) or [older 32-bit phones](https://github.com/abdulraheem81/wick-lantern-runner-app/raw/main/downloads/Wick-1.0.0-android-older-32bit.apk) |
+| Android 7 or newer (contains ads) | [App (.apk)](https://github.com/abdulraheem81/wick-lantern-runner-app/raw/main/downloads/Wick-1.0.1-android.apk) or [older 32-bit phones](https://github.com/abdulraheem81/wick-lantern-runner-app/raw/main/downloads/Wick-1.0.1-android-older-32bit.apk) |
 
 ## Controls
 | Action | Keys |
@@ -26,3 +26,6 @@ Gamepads and touch screens work too.
 
 ## If your device warns you
 The game doesn't have a paid developer certificate. On a Mac, allow it in System Settings under Privacy & Security. On Windows, choose More info, then Run anyway.
+
+## Changes
+**1.0.1** (Android and browser): a fix for the game freezing after an ad closes on phones, and a new Info page.
